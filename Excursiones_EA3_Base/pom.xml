@@ -30,8 +30,11 @@
         <!-- ==========================================================
              EA3: agrega aquí la dependencia del conector JDBC del
              motor de base de datos que utilices (MySQL u Oracle).
-             ========================================================== -->
-
+             ========================================================== -->        <dependency>
+        <groupId>com.google.code.gson</groupId>
+        <artifactId>gson</artifactId>
+        <version>2.13.2</version>
+    </dependency>
     </dependencies>
 
     <build>
