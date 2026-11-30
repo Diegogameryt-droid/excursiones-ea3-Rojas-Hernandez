@@ -5,34 +5,20 @@ import cl.duoc.excursiones.model.Excursion;
 import java.util.List;
 
 /**
- * Operaciones de almacenamiento que utiliza la ventana.
- * <p>
- * Si una operación no puede completarse, debe lanzar PersistenciaException con un
- * mensaje que indique qué operación falló; la ventana muestra ese mensaje en el
- * área de mensajes.
+ * Contrato de acceso a datos de las excursiones. Dice QUÉ se puede hacer, no CÓMO.
+ * Si una operación no puede completarse, lanza {@link PersistenciaException}.
  */
 public interface ExcursionDAO {
 
-    /**
-     * @return todas las excursiones almacenadas, cada una como objeto de su tipo
-     *         (Trekking o Kayak), con todos sus datos y su identificador.
-     */
+    /** Todas las excursiones almacenadas, cada una como objeto de su tipo (Trekking o Kayak). */
     List<Excursion> obtenerTodos() throws PersistenciaException;
 
-    /**
-     * Guarda una excursión nueva con todos sus datos, incluidos los propios de su tipo.
-     * El identificador lo genera la base de datos.
-     */
+    /** Guarda una excursión nueva y le asigna el id generado. */
     void insertar(Excursion excursion) throws PersistenciaException;
 
-    /**
-     * Modifica todos los datos de la excursión que tiene el mismo identificador,
-     * incluidos los propios de su tipo.
-     */
+    /** Modifica la excursión que tiene el id de {@code excursion}. */
     void actualizar(Excursion excursion) throws PersistenciaException;
 
-    /**
-     * Elimina la excursión con el identificador indicado.
-     */
+    /** Elimina la excursión con ese id. */
     void eliminar(int id) throws PersistenciaException;
 }

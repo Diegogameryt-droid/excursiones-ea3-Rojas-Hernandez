@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="01638168-69aa-4ea8-b92b-0743d56a66bb" name="Changes" comment="Añadir las dependencias">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Excursiones_EA3_Base/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Excursiones_EA3_Base/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Excursiones_EA3_Base/src/main/java/cl/duoc/excursiones/conexion/ConexionBD.java" beforeDir="false" afterPath="$PROJECT_DIR$/Excursiones_EA3_Base/src/main/java/cl/duoc/excursiones/conexion/ConexionBD.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Excursiones_EA3_Base/src/main/java/cl/duoc/excursiones/dao/ExcursionDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/Excursiones_EA3_Base/src/main/java/cl/duoc/excursiones/dao/ExcursionDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Excursiones_EA3_Base/src/main/java/cl/duoc/excursiones/dao/PersistenciaException.java" beforeDir="false" afterPath="$PROJECT_DIR$/Excursiones_EA3_Base/src/main/java/cl/duoc/excursiones/dao/PersistenciaException.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Diegogameryt-droid&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Diegogameryt-droid/excursiones-ea3-Rojas-Hernandez&quot;,
+    &quot;accountId&quot;: &quot;e01b37c3-0f48-48b0-8334-a8e77e024c56&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.2089258098701674" />
+      <entry key="MS500" value="4.123460172571057" />
+      <entry key="S2" value="9.003234321433016" />
+      <entry key="S5" value="13.032718128125675" />
+      <entry key="S10" value="17.984277343675984" />
+      <entry key="S30" value="29.021411053720673" />
+      <entry key="S60" value="34.55023005565593" />
+      <entry key="M2" value="38.917876952910554" />
+      <entry key="M5" value="50.621419678333986" />
+      <entry key="M10" value="72.05872116171237" />
+      <entry key="M15" value="88.50865421814069" />
+      <entry key="M30" value="115.51686485106379" />
+      <entry key="H1" value="135.25104971414112" />
+      <entry key="H2" value="147.26206416530061" />
+      <entry key="H4" value="153.8993213469635" />
+      <entry key="D1" value="159.7829276230623" />
+      <entry key="W1" value="160.82528949028423" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="5.843217523341079E-82" />
+      <entry key="S5" value="4.6543750115071515E-33" />
+      <entry key="S10" value="9.570462426446899E-17" />
+      <entry key="S30" value="7.254025358587721E-6" />
+      <entry key="S60" value="0.003928656074702911" />
+      <entry key="M2" value="0.10865354589366132" />
+      <entry key="M5" value="1.2328902922803726" />
+      <entry key="M10" value="3.483163309650769" />
+      <entry key="M15" value="5.134994256655831" />
+      <entry key="M30" value="7.752967751804447" />
+      <entry key="H1" value="9.61527883347952" />
+      <entry key="H2" value="10.73322419106742" />
+      <entry key="H4" value="11.346720868515314" />
+      <entry key="D1" value="11.88824048128983" />
+      <entry key="W1" value="11.983962251457822" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.162840350410535" />
+      <entry key="MS500" value="4.099553225985137" />
+      <entry key="S2" value="8.978295538490803" />
+      <entry key="S5" value="13.005525096435687" />
+      <entry key="S10" value="17.957003949802495" />
+      <entry key="S30" value="29.000011044655384" />
+      <entry key="S60" value="34.53951481075783" />
+      <entry key="M2" value="39.0128890453249" />
+      <entry key="M5" value="51.83164070240756" />
+      <entry key="M10" value="75.51560643871956" />
+      <entry key="M15" value="93.61909601878695" />
+      <entry key="M30" value="123.2520688754932" />
+      <entry key="H1" value="144.85551169596374" />
+      <entry key="H2" value="157.9893011880945" />
+      <entry key="H4" value="165.24289008132675" />
+      <entry key="D1" value="171.67061944479752" />
+      <entry key="W1" value="172.80917277360086" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Mn6mV6Cu0mUAPD0yFNwldF0fiz" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/diego/Downloads/Excursiones_EA3_Base",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="01638168-69aa-4ea8-b92b-0743d56a66bb" name="Changes" comment="" />
+      <created>1795974144136</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795974144136</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Añadir las dependencias" />
+    <option name="LAST_COMMIT_MESSAGE" value="Añadir las dependencias" />
+  </component>
+</project>
